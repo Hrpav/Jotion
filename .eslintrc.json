@@ -1,3 +1,7 @@
 {
-  "extends": "next/core-web-vitals"
+  "extends": "next/core-web-vitals",
+  "plugins": ["no-trailing-spaces"],
+  "rules": {
+    "no-trailing-spaces/no-trailing-spaces": "erorr"
+  }
 }
